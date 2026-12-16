@@ -18,7 +18,7 @@ A mutation brief recorded the target benchmark, failure evidence, instruction se
 | Contrast | A different mechanism may address the same failure better | Choose a different mechanism category, retaining the same underlying problem |
 | Injection or substitution | Missing guidance or an ineffective rule is limiting performance | Add or replace instructions inside a section |
 | Deletion / knockout | Accumulated instructions may add noise or constrain useful behavior | Remove material; periodically consider large sections with weak improvement history |
-| Crossover | Useful changes in different sections may work together | Assemble selected sections from two parent prompts |
+| Crossover | Useful changes in different sections may work together | Assemble two randomly chosen sections from one parent with the rest of the other, which [often produced a copy](whitepaper.md#most-crossovers-were-copies) |
 | Cross-pollination | A useful pattern from another agent may transfer | Rank source sections for mechanism relevance, failure relevance, and recorded performance |
 
 Operator history influenced subsequent choices, including avoiding repeated unproductive mechanisms. Section tracking estimated where another edit might help. These were adaptive search heuristics; their scores did not establish causal contributions of individual sections.
@@ -42,15 +42,15 @@ Managing the instruction Markdown was part of the search design. Repeatedly addi
 - **Choose where to subtract:** rank sections by `line count × (1 − historical improvement rate)`, favoring large sections with weak recorded benefit. The third candidate slot can become a deletion experiment instead of a crossover.
 - **Evaluate the shorter candidate:** deletion produces a candidate that must compete on the benchmark and promotion policy. Shorter text is a hypothesis about efficiency and clarity, not an automatic improvement.
 
-These controls managed the evolving `SKILL.md` prompt. The [OpenViking-inspired memory work](../gemma/architecture.md#openviking-inspired-context-management) addressed a related but separate source of context growth: retrieving and maintaining accumulated knowledge.
+These controls managed the evolving `SKILL.md` prompt. OpenViking-inspired memory work in the surrounding agent system addressed a related but separate source of context growth: retrieving and maintaining accumulated knowledge.
 
 ## 3. Calibrate against actual tasks
 
-### Fresh cycle controls and regression protection in Gemma
+### Phase 1: fresh cycle controls and regression protection
 
-Gemma's inspected runner evaluated **the baseline alongside the new candidates in each cycle**. It constructed a common run plan containing core benchmarks at adaptive depth, up to four additional regression benchmarks not already covered by the core plan, and observational tasks when a refresh was due. Baseline and candidate runs followed that plan, subject to execution and budget limits. Fresh baseline results supplied the control scores against which mutations competed.
+The inspected phase 1 runner evaluated **the baseline alongside the new candidates in each cycle**. It constructed a common run plan containing core benchmarks at adaptive depth, up to four additional regression benchmarks not already covered by the core plan, and observational tasks when a refresh was due. Baseline and candidate runs followed that plan, subject to execution and budget limits. Fresh baseline results supplied the control scores against which mutations competed.
 
-This is distinct from rerunning initial calibration. Gemma could reuse calibration metadata when the instruction hash matched, while still executing the baseline as a cycle participant. Thus “re-baselining each cycle” accurately describes the fresh control comparison, but “forcing a full recalibration of every benchmark each cycle” would overstate the inspected implementation.
+This is distinct from rerunning initial calibration. It could reuse calibration metadata when the instruction hash matched, while still executing the baseline as a cycle participant. Thus “re-baselining each cycle” accurately describes the fresh control comparison, but “forcing a full recalibration of every benchmark each cycle” would overstate the inspected implementation.
 
 Regression protection had several layers:
 
@@ -64,9 +64,9 @@ Regression protection had several layers:
 
 Provisional tasks could remain visible for regression assessment while being excluded from promotion arithmetic. These safeguards were meaningful engineering work; their protection still depended on the checked behaviors and completed coverage.
 
-### Later Crucible calibration reuse
+### Phase 2: calibration reuse
 
-The later Crucible archive made a different resource trade-off: it removed the baseline from the per-cycle candidate run list and used stored calibration scores as the comparison control. The fresh-baseline Gemma path and the later calibration-reuse Crucible path should not be collapsed into one universal rule.
+The second phase made a different resource trade-off: it removed the baseline from the per-cycle candidate run list and used stored calibration scores as the comparison control. The fresh-baseline path and the later calibration-reuse path should not be collapsed into one universal rule.
 
 Baseline calibration evaluated the incumbent prompt and retained benchmark-level acceptance, fitness, resource measurements, and run details. Candidate evaluation reused that reference. The inspected runner could reuse calibration when the prompt hash was unchanged. Prompt identity is necessary but cannot by itself rule out changes in models, checkers, or surrounding execution conditions.
 
@@ -146,6 +146,6 @@ The work stalled because breeding usage and costs were unsustainable for continu
 
 ## Three different meanings of “tests”
 
-**Agent benchmarks** evaluate generated work. **Breeding checks** evaluate artifacts, fitness, and promotion eligibility. **Software regression tests** check that the evaluator and its helpers behave as intended. The portfolio's seven Crucible checks exercise the distributed evidence and logic extracts; they do not rerun historical model benchmarks or verify the entire original execution system.
+**Agent benchmarks** evaluate generated work. **Breeding checks** evaluate artifacts, fitness, and promotion eligibility. **Software regression tests** check that the evaluator and its helpers behave as intended. The portfolio's Crucible checks exercise the distributed evidence and logic extracts; they do not rerun historical model benchmarks or verify the entire original execution system.
 
 The [featured experiment](experiment.md) supplies observations. This methodology page explains the machinery and decisions behind the broader investigation. The [retrospective](retrospective.md) distinguishes implemented controls from proposed follow-up work.

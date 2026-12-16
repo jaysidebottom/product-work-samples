@@ -1,0 +1,66 @@
+{
+  "description": "Judge fields for the baseline runs in experiment.json. Values are recorded, not newly evaluated. Added December 2026.",
+  "source": {
+    "archive": "baseline-20260330T110400Z.zip",
+    "sha256": "fb1e832d195194e94ef4664562a64605228144d13893ddde88ce7dd002c2ca55",
+    "calibrated_at": "2026-03-29T19:55:08.718333+00:00",
+    "prompt_hash": "b581adae5dfa"
+  },
+  "selection": "Both baseline runs of each benchmark represented in experiment.json, in recorded order.",
+  "benchmarks": {
+    "breed-api-event-sourced-ledger": [
+      {
+        "acceptance_score": 0.3333,
+        "fitness": 0.2667,
+        "code_quality_score": 0.5,
+        "judge_skipped": null,
+        "judge_dimensions": {},
+        "judge_strengths_count": 0,
+        "judge_weaknesses_count": 0
+      },
+      {
+        "acceptance_score": 0.4444,
+        "fitness": 0.2889,
+        "code_quality_score": 0.5,
+        "judge_skipped": null,
+        "judge_dimensions": {},
+        "judge_strengths_count": 0,
+        "judge_weaknesses_count": 0
+      }
+    ],
+    "breed-api-middleware-pipeline": [
+      {
+        "acceptance_score": 0.25,
+        "fitness": 0.05,
+        "code_quality_score": 0.0,
+        "judge_skipped": "below_screening_threshold",
+        "judge_dimensions": {},
+        "judge_strengths_count": 0,
+        "judge_weaknesses_count": 0
+      },
+      {
+        "acceptance_score": 0.375,
+        "fitness": 0.425,
+        "code_quality_score": 0.875,
+        "judge_skipped": null,
+        "judge_dimensions": {
+          "correctness": 3.0,
+          "style": 4,
+          "completeness": 4,
+          "conciseness": 3.0
+        },
+        "judge_strengths_count": 6,
+        "judge_weaknesses_count": 6
+      }
+    ]
+  },
+  "whole_calibration": {
+    "runs": 20,
+    "placeholder_quality_runs": 4,
+    "judge_skipped_runs": 1
+  },
+  "limitations": [
+    "The record does not say why judge output was missing.",
+    "Candidate judge fields were not preserved. Candidate quality values can only be inferred from fitness and acceptance."
+  ]
+}

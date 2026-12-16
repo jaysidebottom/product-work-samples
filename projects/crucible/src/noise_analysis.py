@@ -17,6 +17,9 @@ from evolution import check_promotion
 DATA = json.loads((Path(__file__).parent.parent / "evidence" / "experiment.json").read_text())
 MIDDLEWARE, LEDGER = "breed-api-middleware-pipeline", "breed-api-event-sourced-ledger"
 IDS = {"exploit": "mut-783b94e5-01", "contrast": "mut-a6e43e4f-02", "placebo": "cross-b581adae-03"}
+JUDGE = json.loads((Path(__file__).parent.parent / "evidence" / "baseline-judge-fields.json").read_text())
+PLACEHOLDER = 0.5  # quality the archived parser returned when it had no usable judge response
+W_ACCEPTANCE, W_QUALITY = 0.20, 0.40  # specialist weights; below 0.5 acceptance nothing else counts
 THRESHOLD = 0.02  # specialist minimum difference in the archived gate
 
 
@@ -57,6 +60,34 @@ def runs_per_arm(sd, effect):
     return math.ceil(2 * ((1.6449 + 0.8416) * sd / effect) ** 2)
 
 
+def placeholder_runs(benchmark):
+    """Baseline runs whose quality is the parser default: 0.5, not skipped, no judge output."""
+    return [r for r in JUDGE["benchmarks"][benchmark]
+            if r["code_quality_score"] == PLACEHOLDER and not r["judge_skipped"]
+            and not r["judge_dimensions"]
+            and not r["judge_strengths_count"] and not r["judge_weaknesses_count"]]
+
+
+def implied_quality(fitness, acceptance):
+    """Invert fitness = 0.20A + 0.40Q. Valid only where 0 < acceptance < 0.5."""
+    if not 0 < acceptance < 0.5:
+        raise ValueError("formula applies only to acceptance between 0 and 0.5")
+    return (fitness - W_ACCEPTANCE * acceptance) / W_QUALITY
+
+
+def ledger_quality(arm):
+    return [implied_quality(f, a)
+            for f, a in zip(scores(arm, LEDGER), scores(arm, LEDGER, "acceptance"))]
+
+
+def ledger_gap_parts(arm):
+    """Split the ledger mean fitness gain over baseline into acceptance and quality parts."""
+    a = W_ACCEPTANCE * (st.mean(scores(arm, LEDGER, "acceptance"))
+                        - st.mean(scores("baseline", LEDGER, "acceptance")))
+    q = W_QUALITY * (st.mean(ledger_quality(arm)) - st.mean(ledger_quality("baseline")))
+    return a, q
+
+
 def main():
     for name, benchmark in (("Middleware", MIDDLEWARE), ("Ledger", LEDGER)):
         print(f"\n{name}: recorded fitness (acceptance)")
@@ -73,6 +104,18 @@ def main():
             r = gate(arm, control, pick)
             print(f"  {label:11} {arm:8} vs {control:8} delta {r['delta']:+.4f}"
                   f"  p {r['p_value']:.4f}  pass {r['promoted']}")
+
+    print("\nLedger judge scores")
+    print(f"  baseline runs holding the {PLACEHOLDER} placeholder: {len(placeholder_runs(LEDGER))} of"
+          f" {len(JUDGE['benchmarks'][LEDGER])}")
+    for arm in ("baseline", "placebo", "exploit"):
+        q = ledger_quality(arm)
+        print(f"  {arm:9} implied quality", " ".join(f"{x:.4f}" for x in q), f" mean {st.mean(q):.4f}")
+    for arm in ("placebo", "exploit"):
+        a, q = ledger_gap_parts(arm)
+        r = gate(arm, "baseline", lambda x: scores(x, LEDGER, "acceptance"))
+        print(f"  {arm} gain {a + q:.4f}: acceptance {a:.4f}, judged quality {q:.4f} ({q / (a + q):.0%})")
+        print(f"    gate on acceptance alone: delta {r['delta']:+.4f}  p {r['p_value']:.4f}  pass {r['promoted']}")
 
     pool, over, passed = unchanged_prompt_rates()
     sd = st.stdev(pool)

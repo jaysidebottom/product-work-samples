@@ -2,11 +2,13 @@
 
 [Experiment narrative](../experiment.md)
 
-These files are a reviewed extract from the historical Crucible experiment, not synthetic results. No raw operating logs, workspaces, or archive bundles are distributed.
+These files are a reviewed extract from the historical Crucible experiment, not synthetic results. No unprocessed operating logs, workspaces, or archive bundles are distributed.
 
 | Files | Contents |
 |---|---|
 | [experiment.json](experiment.json) | Baseline metadata and selected run values; three candidate metadata objects; all 20 preserved completion events for those IDs; nearby cycle record; explicit lineage limitations |
+| [run-log.json](run-log.json) | All 1,597 logged candidate and baseline runs from March 14 to April 1, 2026, by cycle, added December 2026 for the [whitepaper](../whitepaper.md). The coordinating agent is relabeled as the director |
+| [baseline-judge-fields.json](baseline-judge-fields.json) | Recorded judge fields for the four baseline runs in `experiment.json`, added December 2026 for the [whitepaper](../whitepaper.md) |
 | [baseline-prompt.md](baseline-prompt.md) | Complete archived baseline instruction file |
 | [exploit-prompt.md](exploit-prompt.md) and [exploit.diff](exploit.diff) | Complete domain-rules candidate and exact change from baseline |
 | [contrast-prompt.md](contrast-prompt.md) and [contrast.diff](contrast.diff) | Complete workflow-ordering candidate and exact change from baseline |

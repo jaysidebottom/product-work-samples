@@ -20,7 +20,7 @@ The practical constraints were unsustainable usage and costs for breeding cycles
 
 **More specificity could fit the test.** The exploit candidate addressed a known weakness with several new rules. A higher mean on that task does not show transfer to unfamiliar work, and the multi-part edit makes causal attribution difficult.
 
-**Crossover intent did not guarantee crossover output.** The stored crossover prompt equals baseline. This calls for checks on the final assembled prompt, not just parent metadata or individually validated mutations.
+**Crossover intent did not guarantee crossover output.** The stored crossover prompt equals baseline. A December 2026 review found that 38 of 53 logged crossovers copied a parent or the baseline, because the sections to swap were chosen at random. This calls for checks on the final assembled prompt, not just parent metadata or individually validated mutations.
 
 **Composite fitness could conceal the product outcome.** Acceptance, judged quality, and efficiency are different signals. A single weighted score makes ranking convenient, but can make it harder to explain whether the system actually completed more useful work.
 

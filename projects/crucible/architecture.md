@@ -10,7 +10,7 @@ For the mutation hypotheses, exact fitness weights, promotion equations, calibra
 
 ## Baseline policy evolved
 
-Gemma evaluated a fresh baseline alongside candidates under each cycle's run plan, combining trusted-core comparisons with regression coverage and a director veto reapplied after confirmation. The later Crucible archive reused stored calibration as its control. The diagram abstracts both versions; it does not imply that every cycle performed a complete fresh calibration. See the [version-specific regression account](methodology.md#fresh-cycle-controls-and-regression-protection-in-gemma).
+The first phase evaluated a fresh baseline alongside candidates under each cycle's run plan, combining trusted-core comparisons with regression coverage and a director veto reapplied after confirmation. The second phase reused stored calibration as its control. The diagram abstracts both versions; it does not imply that every cycle performed a complete fresh calibration. See the [version-specific regression account](methodology.md#phase-1-fresh-cycle-controls-and-regression-protection).
 
 ## What changes and what should stay fixed
 

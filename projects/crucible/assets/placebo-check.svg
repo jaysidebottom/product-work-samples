@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="690" viewBox="0 0 1000 690" role="img" aria-labelledby="title desc"><title id="title">Crucible placebo check: recorded fitness by prompt</title><desc id="desc">On the ledger task, both stored baseline scores used placeholder judge scores of 0.5 and sit below all eight candidate scores. The unchanged prompt and the exploit prompt overlap. On the middleware task, six scores from the same baseline text range from 0.05 to 0.585.</desc>
+<rect width="1000" height="690" fill="#f8fafc"/><path d="M40 40h36" stroke="#0f766e" stroke-width="4"/>
+<text x="40" y="82" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="600" fill="#0f172a" text-anchor="start">Same baseline text, different scores</text>
+<text x="40" y="112" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#475569" text-anchor="start">Each dot is one recorded fitness score. Bars mark means. March 29 and 30, 2026.</text>
+<rect x="40" y="140" width="920" height="194" rx="12" fill="white" stroke="#cbd5e1"/>
+<text x="58" y="168" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#0f172a" text-anchor="start">Ledger task</text>
+<path d="M300.0 180V328" stroke="#e2e8f0"/>
+<text x="300.0" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">0.0</text>
+<path d="M391.4 180V328" stroke="#e2e8f0"/>
+<text x="391.4" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">0.1</text>
+<path d="M482.9 180V328" stroke="#e2e8f0"/>
+<text x="482.9" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">0.2</text>
+<path d="M574.3 180V328" stroke="#e2e8f0"/>
+<text x="574.3" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">0.3</text>
+<path d="M665.7 180V328" stroke="#e2e8f0"/>
+<text x="665.7" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">0.4</text>
+<path d="M757.1 180V328" stroke="#e2e8f0"/>
+<text x="757.1" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">0.5</text>
+<path d="M848.6 180V328" stroke="#e2e8f0"/>
+<text x="848.6" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">0.6</text>
+<path d="M940.0 180V328" stroke="#e2e8f0"/>
+<text x="940.0" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">0.7</text>
+<text x="58" y="206" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#0f172a" text-anchor="start">Stored baseline</text>
+<text x="58" y="223" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start">March 29</text>
+<path d="M554.0 190V226" stroke="#b45309" stroke-width="3" opacity="0.45"/>
+<circle cx="543.8" cy="208" r="6" fill="white" stroke="#b45309" stroke-width="2.5"/>
+<circle cx="564.1" cy="208" r="6" fill="white" stroke="#b45309" stroke-width="2.5"/>
+<text x="58" y="256" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#0f172a" text-anchor="start">Unchanged prompt</text>
+<text x="58" y="273" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start">March 30, labeled crossover</text>
+<path d="M643.0 240V276" stroke="#0f766e" stroke-width="3" opacity="0.45"/>
+<circle cx="641.9" cy="258" r="6" fill="#0f766e"/>
+<circle cx="660.1" cy="258" r="6" fill="#0f766e"/>
+<circle cx="628.1" cy="258" r="6" fill="#0f766e"/>
+<circle cx="641.9" cy="245" r="6" fill="#0f766e"/>
+<text x="58" y="306" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#0f172a" text-anchor="start">Exploit prompt</text>
+<text x="58" y="323" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start">March 30</text>
+<path d="M651.0 290V326" stroke="#6d28d9" stroke-width="3" opacity="0.45"/>
+<circle cx="641.9" cy="308" r="6" fill="#6d28d9"/>
+<circle cx="660.1" cy="308" r="6" fill="#6d28d9"/>
+<circle cx="641.9" cy="295" r="6" fill="#6d28d9"/>
+<circle cx="660.1" cy="295" r="6" fill="#6d28d9"/>
+<rect x="40" y="370" width="920" height="244" rx="12" fill="white" stroke="#cbd5e1"/>
+<text x="58" y="398" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#0f172a" text-anchor="start">Middleware task</text>
+<path d="M300.0 410V608" stroke="#e2e8f0"/>
+<text x="300.0" y="632" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">0.0</text>
+<path d="M391.4 410V608" stroke="#e2e8f0"/>
+<text x="391.4" y="632" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">0.1</text>
+<path d="M482.9 410V608" stroke="#e2e8f0"/>
+<text x="482.9" y="632" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">0.2</text>
+<path d="M574.3 410V608" stroke="#e2e8f0"/>
+<text x="574.3" y="632" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">0.3</text>
+<path d="M665.7 410V608" stroke="#e2e8f0"/>
+<text x="665.7" y="632" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">0.4</text>
+<path d="M757.1 410V608" stroke="#e2e8f0"/>
+<text x="757.1" y="632" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">0.5</text>
+<path d="M848.6 410V608" stroke="#e2e8f0"/>
+<text x="848.6" y="632" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">0.6</text>
+<path d="M940.0 410V608" stroke="#e2e8f0"/>
+<text x="940.0" y="632" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">0.7</text>
+<text x="58" y="436" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#0f172a" text-anchor="start">Stored baseline</text>
+<text x="58" y="453" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start">March 29</text>
+<path d="M517.1 420V456" stroke="#b45309" stroke-width="3" opacity="0.45"/>
+<circle cx="345.7" cy="438" r="6" fill="#b45309"/>
+<circle cx="688.6" cy="438" r="6" fill="#b45309"/>
+<text x="58" y="486" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#0f172a" text-anchor="start">Unchanged prompt</text>
+<text x="58" y="503" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start">March 30, labeled crossover</text>
+<path d="M681.7 470V506" stroke="#0f766e" stroke-width="3" opacity="0.45"/>
+<circle cx="834.9" cy="488" r="6" fill="#0f766e"/>
+<circle cx="757.1" cy="488" r="6" fill="#0f766e"/>
+<circle cx="345.7" cy="488" r="6" fill="#0f766e"/>
+<circle cx="789.1" cy="488" r="6" fill="#0f766e"/>
+<text x="58" y="536" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#0f172a" text-anchor="start">Exploit prompt</text>
+<text x="58" y="553" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start">March 30</text>
+<path d="M791.4 520V556" stroke="#6d28d9" stroke-width="3" opacity="0.45"/>
+<circle cx="784.6" cy="538" r="6" fill="#6d28d9"/>
+<circle cx="784.6" cy="525" r="6" fill="#6d28d9"/>
+<circle cx="834.9" cy="538" r="6" fill="#6d28d9"/>
+<circle cx="761.7" cy="538" r="6" fill="#6d28d9"/>
+<text x="58" y="586" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#0f172a" text-anchor="start">Contrast prompt</text>
+<text x="58" y="603" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start">March 30</text>
+<path d="M567.4 570V606" stroke="#64748b" stroke-width="3" opacity="0.45"/>
+<circle cx="345.7" cy="588" r="6" fill="#64748b"/>
+<circle cx="784.6" cy="588" r="6" fill="#64748b"/>
+<circle cx="345.7" cy="575" r="6" fill="#64748b"/>
+<circle cx="793.7" cy="575" r="6" fill="#64748b"/>
+<circle cx="47" cy="649" r="6" fill="white" stroke="#b45309" stroke-width="2.5"/>
+<text x="62" y="654" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">Hollow: the judge result was missing, so quality was recorded as the 0.5 default.</text>
+<text x="40" y="678" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">HISTORICAL RECORDS  /  RETROSPECTIVE ANALYSIS  /  NO VALIDATED CAPABILITY GAIN</text>
+</svg>

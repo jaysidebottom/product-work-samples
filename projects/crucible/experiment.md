@@ -24,7 +24,7 @@ Read the [exploit prompt](evidence/exploit-prompt.md) and [exact diff](evidence/
 
 The exploit change was substantial: it changed several instructions at once. Its outcomes cannot isolate whether ordering, timeouts, error handling, or another added rule helped. Some rules also prescribe fixed values or language-specific terminology, which could constrain otherwise reasonable solutions.
 
-The crossover metadata identifies the two parents and swap indices `[5, 1]`. That metadata does not match the stored outcome. The evidence establishes the artifact discrepancy; it does not conclusively locate the historical cause in section indexing, assembly, or archival behavior.
+The crossover metadata identifies the two parents and swap indices `[5, 1]`. That metadata does not match the stored outcome. The archived runner chose the two sections at random. Rerunning the preserved crossover function on these parents with the recorded indices returns the baseline exactly, because index 1 takes the unedited languages section from the exploit parent and the unedited role section comes from the contrast parent. See the [whitepaper](whitepaper.md#most-crossovers-were-copies).
 
 ## Recorded outcomes
 

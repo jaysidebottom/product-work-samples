@@ -2,7 +2,7 @@
 
 **Jeffrey Sidebottom · Personal experimental project · Historical evidence and offline inspection tools**
 
-Crucible explored whether systematic changes to agent instructions could produce repeatable improvements worth the cost of generating and evaluating them. It grew out of [Gemma](../gemma/README.md), where agent coordination, memory, practice, and breeding ideas were already being developed.
+Crucible explored whether systematic changes to agent instructions could produce repeatable improvements worth the cost of generating and evaluating them. It began inside a multi-agent system with a coordinating director and ten specialist agents, then narrowed to a single backend agent.
 
 The project treated prompts as experimental artifacts: generate a change, state its hypothesis, evaluate it, compare it with the baseline, and decide whether to keep it. The work produced mutation and crossover machinery, benchmark evaluation, selection controls, and preserved experiment records. It did not establish generalizable capability gains.
 
@@ -30,11 +30,11 @@ The selected cycle contains exploit, contrast, and crossover artifacts. Deletion
 
 ## How mutations earned promotion
 
-I designed the evaluation policy around both the size of an improvement and the evidence behind it. The archived promotion gate required a one-sided Welch p-value below 0.05 and an absolute mean-fitness increase greater than 0.02 for specialists or 0.05 for the director, alongside applicable regression controls. Fitness combined functional acceptance, judged quality, completion, and resource efficiency, with different scoring branches for failing and more successful runs.
+I designed the evaluation policy around both the size of an improvement and the evidence behind it. The first promotions, on March 14 and 15, 2026, used only the minimum gain. From March 23, the archived promotion gate required a one-sided Welch p-value below 0.05 and an absolute mean-fitness increase greater than 0.02 for specialists or 0.05 for the director, alongside applicable regression controls. Fitness combined functional acceptance, judged quality, completion, and resource efficiency, with different scoring branches for failing and more successful runs.
 
 The experimental architecture linked failure diagnosis to mutation briefs, baseline calibration, artifact checks, benchmark execution, and a recorded selection decision. Exploit and contrast candidates tested competing mechanisms; deletion questioned whether accumulated instructions helped; crossover tested combinations. Adaptive scheduling and confirmation runs attempted to control evaluation expense.
 
-Regression controls and prompt-size management were explicit parts of that design. Gemma's cycle runner re-evaluated the baseline alongside candidates; the later Crucible archive reused calibration to reduce evaluation work. Repetition checks, section-growth limits, and scheduled deletion/knockout candidates challenged instruction bloat instead of allowing mutations only to add more text.
+Regression controls and prompt-size management were explicit parts of that design. The first phase re-evaluated the baseline alongside candidates; the second phase reused calibration to reduce evaluation work. Repetition checks, section-growth limits, and scheduled deletion/knockout candidates challenged instruction bloat instead of allowing mutations only to add more text.
 
 The [experimental-method deep dive](methodology.md) details the mutation logic, exact scoring weights and promotion equations, actual benchmark checks, calibration behavior, and cost trade-offs. It distinguishes the later archived evaluator from the earlier featured experiment.
 
@@ -63,6 +63,8 @@ Andrej Karpathy’s autoresearch influenced how Crucible organized repeated expe
 
 ## Inspect the work
 
+Start with the [whitepaper](whitepaper.md), a December 2026 review of what was built, how it was tested, and what the results show.
+
 1. [Mutation science, scoring formulas, and benchmark design](methodology.md)
 2. [Architecture and experimental controls](architecture.md)
 3. [The experiment, prompts, and recorded outcomes](experiment.md)
@@ -78,4 +80,4 @@ python3 -B -m unittest discover -s projects/crucible/tests -v
 
 The inspector verifies prompt hashes and diffs, then summarizes recorded values. It does not launch models or rerun benchmarks.
 
-[Gemma case study](../gemma/README.md) · [Portfolio index](../../README.md)
+[Portfolio index](../../README.md)

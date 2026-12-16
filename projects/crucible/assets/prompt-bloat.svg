@@ -30,7 +30,7 @@
 <path d="M180 375V329" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
 <rect x="40" y="550" width="920" height="125" rx="10" fill="#eaf3f3"/>
 <text x="58" y="578" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#115e59">Related concern, separate mechanism: memory context</text>
-<text x="58" y="605" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#475569">Gemma’s OpenViking-inspired wrapper controls retrieved knowledge through scope and detail levels.</text>
+<text x="58" y="605" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#475569">A separate OpenViking-inspired wrapper controls retrieved knowledge through scope and detail levels.</text>
 <text x="58" y="628" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#475569">Later Crucible memory maintenance adds gated merging and stale flags; it does not compact SKILL.md.</text>
 <text x="58" y="651" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#475569">No measured prompt-cost savings or capability gains are established by these mechanisms.</text>
 <text x="40" y="718" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#64748b">HISTORICAL IMPLEMENTATION  /  CONCEPTUAL SUMMARY  /  NO VALIDATED CAPABILITY GAIN</text>

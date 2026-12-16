@@ -42,12 +42,12 @@
 <text x="370" y="539" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#475569">Evaluation and operator history inform the next hypothesis</text>
 <rect x="40" y="565" width="440" height="130" rx="12" fill="white" stroke="#cbd5e1"/><rect x="40" y="581" width="3" height="24" fill="#0f766e"/>
 <text x="58" y="591" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0f766e">VERSION DISTINCTION</text>
-<text x="58" y="620" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#0f172a">Gemma: fresh cycle control</text>
+<text x="58" y="620" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#0f172a">Phase 1: fresh cycle control</text>
 <text x="58" y="648" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#475569">Initial calibration may be reused.</text>
 <text x="58" y="672" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#475569">Incumbent runs alongside candidates each cycle.</text>
 <rect x="520" y="565" width="440" height="130" rx="12" fill="white" stroke="#cbd5e1"/><rect x="520" y="581" width="3" height="24" fill="#6d28d9"/>
 <text x="538" y="591" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#6d28d9">VERSION DISTINCTION</text>
-<text x="538" y="620" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#0f172a">Later Crucible: reused control</text>
+<text x="538" y="620" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#0f172a">Phase 2: reused control</text>
 <text x="538" y="648" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#475569">Candidates run against stored calibration scores.</text>
 <text x="538" y="672" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#475569">Prompt identity alone cannot establish stability.</text>
 <text x="40" y="741" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">Later archived machinery is not a version-pinned reconstruction of the March experiment.</text>
